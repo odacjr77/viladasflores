@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vila das Flores</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #2f2f2f;
+      background: #fffaf6;
+    }
+    header {
+      background: #f2d7d9;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 48px;
+      margin: 0;
+      color: #7b3f52;
+    }
+    header p {
+      font-size: 20px;
+      margin-top: 10px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+      padding: 50px 10%;
+    }
+    .hero img, .card img {
+      width: 100%;
+      border-radius: 18px;
+    }
+    .hero h2 {
+      font-size: 36px;
+      color: #6b8f71;
+    }
+    .button {
+      display: inline-block;
+      background: #7b3f52;
+      color: white;
+      padding: 14px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    .section {
+      padding: 40px 10%;
+      text-align: center;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .card {
+      background: white;
+      padding: 18px;
+      border-radius: 20px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    }
+    footer {
+      background: #6b8f71;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+    @media (max-width: 800px) {
+      .hero, .products {
+        grid-template-columns: 1fr;
+      }
+      header h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Vila das Flores</h1>
+  <p>Flores e plantas permanentes para deixar sua casa sempre bonita.</p>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Beleza que dura muito mais</h2>
+    <p>
+      Na Vila das Flores você encontra arranjos, folhagens e plantas permanentes
+      feitas em tecido, com aparência natural e sem necessidade de manutenção.
+    </p>
+    <a class="button" href="#produtos">Conheça os produtos</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?w=900" alt="Arranjo de flores permanentes">
+</section>
+
+<section class="section" id="produtos">
+  <h2>Nossos produtos</h2>
+  <p>Peças decorativas para salas, escritórios, varandas, festas e presentes.</p>
+
+  <div class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=800" alt="Flores decorativas">
+      <h3>Arranjos florais</h3>
+      <p>Composições elegantes para decorar qualquer ambiente.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=800" alt="Plantas decorativas">
+      <h3>Plantas permanentes</h3>
+      <p>Verde bonito o ano inteiro, sem rega e sem sujeira.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1459156212016-c812468e2115?w=800" alt="Decoração com flores">
+      <h3>Decoração especial</h3>
+      <p>Opções para presentear ou transformar seu espaço.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Por que escolher flores permanentes?</h2>
+  <p>
+    Elas não murcham, não precisam de água, são práticas, duráveis e deixam
+    qualquer ambiente mais acolhedor.
+  </p>
+  <a class="button" href="#">Comprar agora</a>
+</section>
+
+<footer>
+  <p>Vila das Flores — flores permanentes, charme de verdade.</p>
+</footer>
+
+</body>
+</html>
